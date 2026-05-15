@@ -9,7 +9,7 @@ It includes 3 main modules:
 3. **Order Management** for admin
 
 The application is built with a monolithic layered architecture using Spring Boot, Thymeleaf, JPA, and PostgreSQL.
-
+You can try it at: localhost:8080/admin/products. It is a main dashboard.
 ---
 
 ## Tech Stack
