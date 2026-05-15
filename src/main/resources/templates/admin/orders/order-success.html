@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Order Success</title>
+    <meta charset="UTF-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="d-flex">
+    <div th:replace="fragments/admin-sidebar :: sidebar('create-order')"></div>
+    <div class="flex-grow-1 p-4">
+        <div class="bg-white rounded shadow-sm p-4">
+            <div class="container mt-5">
+                <div class="alert alert-success">
+                    <h2>Order Created Successfully!</h2>
+                    <p><strong>Order ID:</strong> <span th:text="${order.id}"></span></p>
+                    <p><strong>Customer Name:</strong> <span th:text="${order.customerName}"></span></p>
+                    <p><strong>Phone:</strong> <span th:text="${order.customerPhone}"></span></p>
+                    <p><strong>Address:</strong> <span th:text="${order.customerAddress}"></span></p>
+                    <p><strong>Total Amount:</strong> <span th:text="${order.totalAmount}"></span></p>
+                    <p><strong>Status:</strong> <span th:text="${order.status}"></span></p>
+                    <p><strong>Created At:</strong> <span th:text="${order.createdAt}"></span></p>
+                </div>
+
+                <a th:href="@{/admin/orders/create}" class="btn btn-primary">Create Another Order</a>
+                <a th:href="@{/}" class="btn btn-secondary">Back Home</a>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
